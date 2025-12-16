@@ -1,2 +1,21 @@
+# ide config artifacts
 .idea
+.vscode
+*.user
+*.swp
 
+
+# CPP build artifacts
+cmake-build-*
+build/
+out/
+
+# vcpkg artifacts
+vcpkg_installed
+
+# CMake cache
+CMakeCache.txt
+CMakeFiles/
+
+# MacOS
+.DS_Store
